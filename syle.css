@@ -1,0 +1,356 @@
+/* =========================
+   NOIR BREW - STYLE SHEET
+   ========================= */
+
+/* ---------- RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: #17120f;
+    color: #f5eee7;
+    line-height: 1.6;
+}
+
+/* ---------- GENERAL ---------- */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+.small-text {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #c9a98b;
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h2 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+/* ---------- NAVIGATION ---------- */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+nav {
+    width: 100%;
+    padding: 28px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 0.85rem;
+    color: #eee3d9;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #c9a98b;
+}
+
+/* ---------- HERO ---------- */
+
+.hero {
+    min-height: 100vh;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(23, 18, 15, 0.98) 0%,
+            rgba(23, 18, 15, 0.82) 45%,
+            rgba(23, 18, 15, 0.35) 100%
+        ),
+        url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: clamp(3.2rem, 8vw, 7rem);
+    line-height: 0.95;
+    letter-spacing: -2px;
+    margin-bottom: 30px;
+}
+
+.hero-content > p:not(.small-text) {
+    max-width: 500px;
+    color: #d6cbc1;
+    font-size: 1rem;
+    margin-bottom: 35px;
+}
+
+/* ---------- BUTTON ---------- */
+
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c9a98b;
+    color: #17120f;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background: #f5eee7;
+    transform: translateY(-3px);
+}
+
+/* ---------- ABOUT ---------- */
+
+.about {
+    background: #211914;
+    display: flex;
+    justify-content: center;
+}
+
+.about > div {
+    max-width: 800px;
+    text-align: center;
+}
+
+.about p:not(.small-text) {
+    color: #cfc2b7;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+/* ---------- MENU ---------- */
+
+.menu {
+    background: #17120f;
+}
+
+.menu > h2,
+.menu > .small-text {
+    text-align: center;
+}
+
+.menu-grid {
+    max-width: 1100px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+    background: #3b2c24;
+}
+
+.menu-item {
+    background: #17120f;
+    padding: 45px 35px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.menu-item:hover {
+    background: #211914;
+}
+
+.menu-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.menu-item p {
+    color: #a99c91;
+    font-size: 0.9rem;
+    max-width: 350px;
+}
+
+.menu-item span {
+    position: absolute;
+    top: 45px;
+    right: 35px;
+    color: #c9a98b;
+    font-weight: 600;
+}
+
+/* ---------- CONTACT ---------- */
+
+.contact {
+    background:
+        linear-gradient(
+            rgba(23, 18, 15, 0.88),
+            rgba(23, 18, 15, 0.88)
+        ),
+        url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+}
+
+.contact p:not(.small-text) {
+    color: #d0c4ba;
+    margin-bottom: 10px;
+}
+
+.contact .button {
+    margin-top: 25px;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    padding: 45px 8%;
+    background: #0e0b09;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: #81766e;
+    font-size: 0.75rem;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+
+    nav {
+        padding: 22px 6%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.7rem;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 0 6%;
+        min-height: 90vh;
+
+        background:
+            linear-gradient(
+                90deg,
+                rgba(23, 18, 15, 0.94),
+                rgba(23, 18, 15, 0.65)
+            ),
+            url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80");
+
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 13vw, 5rem);
+    }
+
+    /* Sections */
+
+    section {
+        padding: 75px 6%;
+    }
+
+    /* Menu */
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+
+    .menu-item {
+        padding: 35px 25px;
+    }
+
+    .menu-item span {
+        top: 35px;
+        right: 25px;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 35px 6%;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+/* ---------- SMALL PHONES ---------- */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 1.1rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 0.65rem;
+    }
+
+    .hero-content > p:not(.small-text) {
+        font-size: 0.9rem;
+    }
+
+    .button {
+        padding: 13px 22px;
+    }
+}
