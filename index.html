@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,49 +12,78 @@
 
 <body>
 
+    <!-- ================= NAVIGATION ================= -->
+
     <header>
         <nav>
-            <div class="logo">NOIR BREW</div>
+
+            <a href="#" class="logo">NOIR BREW</a>
 
             <div class="nav-links">
                 <a href="#about">About</a>
                 <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
                 <a href="#contact">Contact</a>
             </div>
+
         </nav>
     </header>
 
 
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- ================= HERO ================= -->
+
         <section class="hero">
 
             <div class="hero-content">
 
-                <p class="small-text">SPECIALTY COFFEE • GOOD VIBES</p>
+                <p class="small-text">
+                    SPECIALTY COFFEE • GOOD VIBES
+                </p>
 
-                <h1>COFFEE.<br>CONVERSATIONS.<br>CONNECTIONS.</h1>
+                <h1>
+                    COFFEE.<br>
+                    CONVERSATIONS.<br>
+                    CONNECTIONS.
+                </h1>
 
-                <p>
+                <p class="hero-description">
                     Crafted coffee, freshly baked treats and a space
                     made for slowing down.
                 </p>
 
-                <a href="#menu" class="button">EXPLORE MENU</a>
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="button">
+                        EXPLORE MENU
+                    </a>
+
+                    <a href="#contact" class="text-link">
+                        FIND US →
+                    </a>
+
+                </div>
 
             </div>
 
         </section>
 
 
-        <!-- ABOUT -->
+        <!-- ================= ABOUT ================= -->
+
         <section id="about" class="about">
 
-            <div>
-                <p class="small-text">OUR STORY</p>
+            <div class="about-content">
 
-                <h2>More than just coffee.</h2>
+                <p class="small-text">
+                    OUR STORY
+                </p>
+
+                <h2>
+                    More than<br>
+                    just coffee.
+                </h2>
 
                 <p>
                     Noir Brew is a modern neighborhood café where
@@ -64,42 +94,195 @@
                     From carefully brewed coffee to freshly baked
                     desserts, everything is made with attention to detail.
                 </p>
+
             </div>
 
         </section>
 
 
-        <!-- MENU -->
+        <!-- ================= SIGNATURE DRINKS ================= -->
+
+        <section class="signature">
+
+            <div class="section-heading">
+
+                <p class="small-text">
+                    SIGNATURES
+                </p>
+
+                <h2>
+                    Made to be remembered.
+                </h2>
+
+            </div>
+
+
+            <div class="drink-grid">
+
+                <article class="drink-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85"
+                        alt="Iced coffee">
+
+                    <div class="drink-info">
+
+                        <h3>
+                            Cold Coffee
+                        </h3>
+
+                        <p>
+                            Rich, creamy and perfectly chilled.
+                        </p>
+
+                        <span>
+                            ₹149
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="drink-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=85"
+                        alt="Cappuccino">
+
+                    <div class="drink-info">
+
+                        <h3>
+                            Cappuccino
+                        </h3>
+
+                        <p>
+                            Smooth espresso with silky milk foam.
+                        </p>
+
+                        <span>
+                            ₹129
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="drink-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=900&q=85"
+                        alt="Mocha coffee">
+
+                    <div class="drink-info">
+
+                        <h3>
+                            Dark Mocha
+                        </h3>
+
+                        <p>
+                            Chocolate, espresso and steamed milk.
+                        </p>
+
+                        <span>
+                            ₹159
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MENU ================= -->
+
         <section id="menu" class="menu">
 
-            <p class="small-text">WHAT WE SERVE</p>
+            <div class="section-heading">
 
-            <h2>Our Favorites</h2>
+                <p class="small-text">
+                    OUR MENU
+                </p>
 
-            <div class="menu-grid">
+                <h2>
+                    Something for<br>
+                    every mood.
+                </h2>
 
-                <div class="menu-item">
-                    <h3>Cold Coffee</h3>
-                    <p>Rich, creamy and perfectly chilled.</p>
-                    <span>₹149</span>
+            </div>
+
+
+            <div class="menu-container">
+
+                <div class="menu-category">
+
+                    <h3>
+                        Coffee
+                    </h3>
+
+                    <div class="menu-row">
+                        <span>Espresso</span>
+                        <strong>₹99</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Americano</span>
+                        <strong>₹109</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Cappuccino</span>
+                        <strong>₹129</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Café Latte</span>
+                        <strong>₹139</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Dark Mocha</span>
+                        <strong>₹159</strong>
+                    </div>
+
                 </div>
 
-                <div class="menu-item">
-                    <h3>Cappuccino</h3>
-                    <p>Classic espresso with silky milk foam.</p>
-                    <span>₹129</span>
-                </div>
 
-                <div class="menu-item">
-                    <h3>Mocha</h3>
-                    <p>Chocolate, espresso and steamed milk.</p>
-                    <span>₹159</span>
-                </div>
+                <div class="menu-category">
 
-                <div class="menu-item">
-                    <h3>Cheesecake</h3>
-                    <p>Creamy, smooth and freshly prepared.</p>
-                    <span>₹179</span>
+                    <h3>
+                        Bites
+                    </h3>
+
+                    <div class="menu-row">
+                        <span>Classic Cheesecake</span>
+                        <strong>₹179</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Chocolate Brownie</span>
+                        <strong>₹129</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Butter Croissant</span>
+                        <strong>₹119</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Garlic Toast</span>
+                        <strong>₹109</strong>
+                    </div>
+
+                    <div class="menu-row">
+                        <span>Chocolate Cookie</span>
+                        <strong>₹89</strong>
+                    </div>
+
                 </div>
 
             </div>
@@ -107,35 +290,160 @@
         </section>
 
 
-        <!-- CONTACT -->
+        <!-- ================= GALLERY ================= -->
+
+        <section id="gallery" class="gallery">
+
+            <div class="section-heading">
+
+                <p class="small-text">
+                    THE SPACE
+                </p>
+
+                <h2>
+                    Come for the coffee.<br>
+                    Stay for the vibe.
+                </h2>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <img
+                    src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85"
+                    alt="Café interior">
+
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85"
+                    alt="Coffee shop">
+
+                <img
+                    src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=1200&q=85"
+                    alt="Café table">
+
+                <img
+                    src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=85"
+                    alt="Coffee shop atmosphere">
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= REVIEWS ================= -->
+
+        <section class="reviews">
+
+            <p class="small-text">
+                PEOPLE LOVE US
+            </p>
+
+            <blockquote>
+                “The coffee is amazing, but the atmosphere
+                is what keeps me coming back.”
+            </blockquote>
+
+            <p class="review-author">
+                — AARAV, REGULAR
+            </p>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
         <section id="contact" class="contact">
 
-            <p class="small-text">COME SAY HI</p>
+            <div class="contact-content">
 
-            <h2>Let's have coffee.</h2>
+                <p class="small-text">
+                    COME SAY HI
+                </p>
 
-            <p>
-                Open daily · 10:00 AM – 11:00 PM
-            </p>
+                <h2>
+                    Let's have<br>
+                    coffee.
+                </h2>
 
-            <p>
-                📍 Your City, India
-            </p>
+                <div class="contact-details">
 
-            <a href="#" class="button">GET DIRECTIONS</a>
+                    <p>
+                        📍 Your City, India
+                    </p>
+
+                    <p>
+                        Open daily · 10:00 AM – 11:00 PM
+                    </p>
+
+                </div>
+
+
+                <div class="contact-buttons">
+
+    <a
+        href="https://www.google.com/maps"
+        target="_blank"
+        class="button"
+    >
+        GET DIRECTIONS
+    </a>
+
+    <a
+        href="https://wa.me/919999999999"
+        target="_blank"
+        class="button secondary-button"
+    >
+        WHATSAPP US
+    </a>
+
+    <a
+        href="https://instagram.com/"
+        target="_blank"
+        class="button secondary-button"
+    >
+        INSTAGRAM
+    </a>
+
+    <a
+    href="tel:+919999999999"
+    class="button secondary-button"
+>
+    CALL US
+</a>
+
+</div>
+
+            </div>
 
         </section>
 
     </main>
 
 
+    <!-- ================= FOOTER ================= -->
+
     <footer>
 
-        <div class="logo">NOIR BREW</div>
+        <div class="logo">
+            NOIR BREW
+        </div>
 
-        <p>© 2026 Noir Brew. Demo website.</p>
+        <div class="footer-links">
+
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <p>
+            © 2026 Noir Brew
+        </p>
 
     </footer>
 
 </body>
+
 </html>
